@@ -1,6 +1,6 @@
 # IMPLEMENTATION OF HUFFMAN CODING ALGORITHM
 
-**NAME:** THARSHINI.M 
+**NAME:** THARSHINI.M    
 **REG NO:** 212224230287
 
 ## Aim
@@ -106,7 +106,8 @@ for char, code in huffman_codes.items():
 
 ## Output
 
-<img width="392" height="360" alt="image" src="https://github.com/user-attachments/assets/59721177-11df-43ce-b5dd-58ce5ca87c4f" />
+<img width="164" height="122" alt="{D4727B8C-E5F3-4902-90FD-4C15BC4C4D19}" src="https://github.com/user-attachments/assets/b880ae2d-a794-443d-9e35-e879f0fe788a" />
+
 
 
 ## Result
